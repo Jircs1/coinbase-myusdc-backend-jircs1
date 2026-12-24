@@ -13,10 +13,10 @@ importers:
         version: 5.0.35(react@18.3.1)
       '@coinbase/coinbase-sdk':
         specifier: ^0.4.0
-        version: 0.4.0
+        version: 0.4.0(debug@4.3.7(supports-color@5.5.0))
       axios:
         specifier: ^1.6.5
-        version: 1.7.7
+        version: 1.7.7(debug@4.3.7(supports-color@5.5.0))
       cors:
         specifier: ^2.8.5
         version: 2.8.5
@@ -25,13 +25,13 @@ importers:
         version: 16.4.5
       express:
         specifier: ^4.18.2
-        version: 4.19.2
+        version: 4.19.2(supports-color@5.5.0)
       jsonwebtoken:
         specifier: ^9.0.2
         version: 9.0.2
       mongoose:
         specifier: ^8.6.1
-        version: 8.6.1
+        version: 8.6.1(supports-color@5.5.0)
       svix:
         specifier: ^1.32.0
         version: 1.32.0
@@ -70,6 +70,7 @@ packages:
   '@clerk/clerk-sdk-node@5.0.35':
     resolution: {integrity: sha512-pJz7KOgOTIRjY9mXqd+v1xcZiI2fUWkb2AA+rs+OUEiieAA7jtA3HTbYtHcYSmLrtJWYtH5doYZDY9kajcAnDw==}
     engines: {node: '>=18.17.0'}
+    deprecated: 'January 10 2025 marks the end of support for @clerk/clerk-sdk-node as previously announced in our October 2024 deprecation notice. Express users can migrate to the @clerk/express package. For more information, you can find our changelog here: https://clerk.com/changelog/2025-01-10-node-sdk-eol'
 
   '@clerk/shared@2.6.2':
     resolution: {integrity: sha512-RkrNknIr98GPu3srXLhjJViC1Mom1gUsRMNnf1deibX2yvRnndloZGnFb0qxf+pFL/NCkKd3nSHtK3eCJQrVYQ==}
@@ -227,6 +228,7 @@ packages:
 
   axios-retry@4.5.0:
     resolution: {integrity: sha512-aR99oXhpEDGo0UuAlYcn2iGRds30k366Zfa05XWScR9QaQD4JYiP3/1Qt1u7YlefUOK+cn0CcwoL1oefavQUlQ==}
+    deprecated: axios-retry is no longer maintained. See https://github.com/softonic/axios-retry for alternatives.
     peerDependencies:
       axios: 0.x || 1.x
 
@@ -839,8 +841,8 @@ packages:
     resolution: {integrity: sha512-TKWX8xvoGHrxVdqbYeZM9w+izTF4b9z3NhSaDkdn81btvuh+ivbIMGT/zQvDtTFWhRlThpoz6LEYTr7n8A5GcA==}
     engines: {node: '>=14.0.0'}
 
-  semver@7.6.3:
-    resolution: {integrity: sha512-oVekP1cKtI+CTDvHWYFUcMtsK/00wmAEfyqKfNdARm8u1wNVhSgaX7A8d4UuIlUI5e84iEwOhs7ZPYRmzU9U6A==}
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -1075,12 +1077,12 @@ snapshots:
     dependencies:
       csstype: 3.1.1
 
-  '@coinbase/coinbase-sdk@0.4.0':
+  '@coinbase/coinbase-sdk@0.4.0(debug@4.3.7(supports-color@5.5.0))':
     dependencies:
       '@scure/bip32': 1.5.0
-      axios: 1.7.7
-      axios-mock-adapter: 1.22.0(axios@1.7.7)
-      axios-retry: 4.5.0(axios@1.7.7)
+      axios: 1.7.7(debug@4.3.7(supports-color@5.5.0))
+      axios-mock-adapter: 1.22.0(axios@1.7.7(debug@4.3.7(supports-color@5.5.0)))
+      axios-retry: 4.5.0(axios@1.7.7(debug@4.3.7(supports-color@5.5.0)))
       bip32: 4.0.0
       bip39: 3.1.0
       decimal.js: 10.4.3
@@ -1226,20 +1228,20 @@ snapshots:
 
   asynckit@0.4.0: {}
 
-  axios-mock-adapter@1.22.0(axios@1.7.7):
+  axios-mock-adapter@1.22.0(axios@1.7.7(debug@4.3.7(supports-color@5.5.0))):
     dependencies:
-      axios: 1.7.7
+      axios: 1.7.7(debug@4.3.7(supports-color@5.5.0))
       fast-deep-equal: 3.1.3
       is-buffer: 2.0.5
 
-  axios-retry@4.5.0(axios@1.7.7):
+  axios-retry@4.5.0(axios@1.7.7(debug@4.3.7(supports-color@5.5.0))):
     dependencies:
-      axios: 1.7.7
+      axios: 1.7.7(debug@4.3.7(supports-color@5.5.0))
       is-retry-allowed: 2.2.0
 
-  axios@1.7.7:
+  axios@1.7.7(debug@4.3.7(supports-color@5.5.0)):
     dependencies:
-      follow-redirects: 1.15.9
+      follow-redirects: 1.15.9(debug@4.3.7(supports-color@5.5.0))
       form-data: 4.0.0
       proxy-from-env: 1.1.0
     transitivePeerDependencies:
@@ -1270,11 +1272,11 @@ snapshots:
 
   bn.js@4.12.0: {}
 
-  body-parser@1.20.2:
+  body-parser@1.20.2(supports-color@5.5.0):
     dependencies:
       bytes: 3.1.2
       content-type: 1.0.5
-      debug: 2.6.9
+      debug: 2.6.9(supports-color@5.5.0)
       depd: 2.0.0
       destroy: 1.2.0
       http-errors: 2.0.0
@@ -1381,9 +1383,11 @@ snapshots:
 
   csstype@3.1.1: {}
 
-  debug@2.6.9:
+  debug@2.6.9(supports-color@5.5.0):
     dependencies:
       ms: 2.0.0
+    optionalDependencies:
+      supports-color: 5.5.0
 
   debug@4.3.7(supports-color@5.5.0):
     dependencies:
@@ -1457,21 +1461,21 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  express@4.19.2:
+  express@4.19.2(supports-color@5.5.0):
     dependencies:
       accepts: 1.3.8
       array-flatten: 1.1.1
-      body-parser: 1.20.2
+      body-parser: 1.20.2(supports-color@5.5.0)
       content-disposition: 0.5.4
       content-type: 1.0.5
       cookie: 0.6.0
       cookie-signature: 1.0.6
-      debug: 2.6.9
+      debug: 2.6.9(supports-color@5.5.0)
       depd: 2.0.0
       encodeurl: 1.0.2
       escape-html: 1.0.3
       etag: 1.8.1
-      finalhandler: 1.2.0
+      finalhandler: 1.2.0(supports-color@5.5.0)
       fresh: 0.5.2
       http-errors: 2.0.0
       merge-descriptors: 1.0.1
@@ -1483,8 +1487,8 @@ snapshots:
       qs: 6.11.0
       range-parser: 1.2.1
       safe-buffer: 5.2.1
-      send: 0.18.0
-      serve-static: 1.15.0
+      send: 0.18.0(supports-color@5.5.0)
+      serve-static: 1.15.0(supports-color@5.5.0)
       setprototypeof: 1.2.0
       statuses: 2.0.1
       type-is: 1.6.18
@@ -1501,9 +1505,9 @@ snapshots:
     dependencies:
       to-regex-range: 5.0.1
 
-  finalhandler@1.2.0:
+  finalhandler@1.2.0(supports-color@5.5.0):
     dependencies:
-      debug: 2.6.9
+      debug: 2.6.9(supports-color@5.5.0)
       encodeurl: 1.0.2
       escape-html: 1.0.3
       on-finished: 2.4.1
@@ -1513,7 +1517,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  follow-redirects@1.15.9: {}
+  follow-redirects@1.15.9(debug@4.3.7(supports-color@5.5.0)):
+    optionalDependencies:
+      debug: 4.3.7(supports-color@5.5.0)
 
   form-data@4.0.0:
     dependencies:
@@ -1630,7 +1636,7 @@ snapshots:
       lodash.isstring: 4.0.1
       lodash.once: 4.1.1
       ms: 2.1.3
-      semver: 7.6.3
+      semver: 7.8.6
 
   jwa@1.4.1:
     dependencies:
@@ -1716,13 +1722,13 @@ snapshots:
       bson: 6.8.0
       mongodb-connection-string-url: 3.0.1
 
-  mongoose@8.6.1:
+  mongoose@8.6.1(supports-color@5.5.0):
     dependencies:
       bson: 6.8.0
       kareem: 2.6.3
       mongodb: 6.8.0
       mpath: 0.9.0
-      mquery: 5.0.0
+      mquery: 5.0.0(supports-color@5.5.0)
       ms: 2.1.3
       sift: 17.1.3
     transitivePeerDependencies:
@@ -1737,7 +1743,7 @@ snapshots:
 
   mpath@0.9.0: {}
 
-  mquery@5.0.0:
+  mquery@5.0.0(supports-color@5.5.0):
     dependencies:
       debug: 4.3.7(supports-color@5.5.0)
     transitivePeerDependencies:
@@ -1783,7 +1789,7 @@ snapshots:
       ignore-by-default: 1.0.1
       minimatch: 3.1.2
       pstree.remy: 1.1.8
-      semver: 7.6.3
+      semver: 7.8.6
       simple-update-notifier: 2.0.0
       supports-color: 5.5.0
       touch: 3.1.1
@@ -1866,11 +1872,11 @@ snapshots:
       node-addon-api: 5.1.0
       node-gyp-build: 4.8.2
 
-  semver@7.6.3: {}
+  semver@7.8.6: {}
 
-  send@0.18.0:
+  send@0.18.0(supports-color@5.5.0):
     dependencies:
-      debug: 2.6.9
+      debug: 2.6.9(supports-color@5.5.0)
       depd: 2.0.0
       destroy: 1.2.0
       encodeurl: 1.0.2
@@ -1886,12 +1892,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  serve-static@1.15.0:
+  serve-static@1.15.0(supports-color@5.5.0):
     dependencies:
       encodeurl: 1.0.2
       escape-html: 1.0.3
       parseurl: 1.3.3
-      send: 0.18.0
+      send: 0.18.0(supports-color@5.5.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -1922,7 +1928,7 @@ snapshots:
 
   simple-update-notifier@2.0.0:
     dependencies:
-      semver: 7.6.3
+      semver: 7.8.6
 
   snake-case@3.0.4:
     dependencies:
